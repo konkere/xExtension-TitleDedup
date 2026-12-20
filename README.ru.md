@@ -37,7 +37,7 @@
 
 ```sh
 cd /path/to/FreshRSS/extensions
-git clone https://github.com/konkere/xExtension-TitleDedup.git
+git clone https://github.com/chenhaoc/freshrss-dedup-extension.git xExtension-TitleDedup
 ```
 
 Обновление — `git pull` в `extensions/xExtension-TitleDedup`.
